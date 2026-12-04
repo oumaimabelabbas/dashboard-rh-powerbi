@@ -23,5 +23,3 @@ Power BI, DAX
 ## Aperçu
 ![Dashboard RH](dashboard-rh.png)
 
-## Fichier
-dashboard-rh.pbix
